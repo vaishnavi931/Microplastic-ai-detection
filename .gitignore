@@ -1,0 +1,9 @@
+venv/
+runs/
+final_dataset/
+*.pt
+*.zip
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
